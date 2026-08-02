@@ -1,6 +1,8 @@
 # Midproxy
 
-HTTP/HTTPS middleman proxy that automatically detects and solves Cloudflare challenges using browser automation.
+Midproxy is an HTTP/HTTPS forward proxy that detects Cloudflare challenges and coordinates browser-based clearance solving. It combines TLS interception, bounded request retries, upstream proxy failover, distributed rate limiting, response caching, and asynchronous solver workers.
+
+HTTP requests enter the forwarding pipeline without tunneling. HTTPS `CONNECT` tunnels are terminated with dynamically generated certificates so the proxy can inspect, route, cache, retry, and solve requests through the same pipeline.
 
 ## Architecture
 
